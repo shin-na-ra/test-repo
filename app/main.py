@@ -24,7 +24,7 @@ st.set_page_config(
 )
 
 
-st.title("🤖[GITHUB] RAG Demo")
+st.title("🤖[GITHUB] RAG Demo 수정수정")
 st.caption("MariaDB VectorStore + OpenAI Embedding + RAG")
 
 # =========================
